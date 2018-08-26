@@ -40,3 +40,22 @@ https://github.com/krebszattila/jquery-plate#options
 
 To disable the plate effect for a module position, simply set the options to zero. As example : 
 perspective: 0, maxRotation: 0, animationDuration: 0
+
+
+### Image with text
+You can display an image on a side and some text on the other side, with the background color of your choice.
+It's easy and there's 148 colors available. Simply, insert these lines into your HTML editor : 
+
+    <div class="image-text-right color-lightslategrey">
+      <a class="image-text-image" style="background-image:url('images/YOUR-IMAGE.jpg');"  href="URL OF THE LINK" >Description</a>
+      <div class="image-text-column">
+        <div>
+          <h2>Your Title</h2>
+          <p>Your text here</p>
+          <p><a  href="URL OF THE LINK" >View more</a></p>
+        </div>
+      </div>
+    </div>
+
+The result is responsive :
+http://www.template-joomspirit.com/template-joomla/template-123/index.php?option=com_content&view=article&id=41&Itemid=179
