@@ -4,11 +4,16 @@ Welcome to the joomspirit_99 wiki!
 
 Enable hover3d in the general configuration panel.
 
-Populate the _img_ tag like this : 
+Populate the `<img>` tag like this : 
 
     <div class="hover3d">
       <div class="hover3d-card">
-        <div class="hover3d-image"><img src="images/example.jpg" alt="" /></div>
+        <div class="hover3d-image"><img src="images/your-image.jpg" alt="" />
+          <div class="hover3d-detail">Your detail</div>
+          <h3 class="hover3d-title">Your title</h3>
+          <a class="hover3d-link" href="your url link" ></a>
+          <div class="hover3d-text">Your text</div>
+        </div>
       </div>
     </div>
 
