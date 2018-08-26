@@ -7,14 +7,17 @@ Enable hover3d in the general configuration panel.
 Populate the `<img>` tag like this : 
 
     <div class="hover3d">
+      <a class="hover3d-link" href="your url link" >
       <div class="hover3d-card">
-        <div class="hover3d-image"><img src="images/your-image.jpg" alt="" />
-          <div class="hover3d-detail">Your detail</div>
-          <h3 class="hover3d-title">Your title</h3>
-          <a class="hover3d-link" href="your url link" ></a>
-          <div class="hover3d-text">Your text</div>
+        <div class="hover3d-image"><img src="images/your-image.jpg" alt="" /></div>
+          <div class="hover3d-detail">
+            <div>
+              <h3 class="hover3d-title">Your title</h3>
+              <div class="hover3d-text">Your text</div>
+            </div>
         </div>
       </div>
+      </a>
     </div>
 
 You can mix other image effects with the hover 3D.
