@@ -50,8 +50,8 @@ To disable the plate effect for a module position, simply set the options to zer
 perspective: 0, maxRotation: 0, animationDuration: 0
 
 
-### Image with text
-You can display an image on a side and some text on the other side, with the background color of your choice.
+### Image with text horizontally
+You can display an image on a side (left or right) and some text on the other side, with the background color of your choice.
 It's easy and there's 148 colors available. Simply, insert these lines into your HTML editor : 
 
     <div class="image-text-right color-lightslategrey">
@@ -67,3 +67,17 @@ It's easy and there's 148 colors available. Simply, insert these lines into your
 
 The result is responsive :
 http://www.template-joomspirit.com/template-joomla/template-123/index.php?option=com_content&view=article&id=41&Itemid=179
+
+### Image with text vertically
+
+You can create a block with an image on the top and the text of your choice below.
+Simply, insert these lines into your HTML editor : 
+<div class="image-text-below color-slateblue">
+  <span class="image-text-image-below" style="background-image:url('images/transports/E-Fan.jpg');" >E-Fan</span>
+  <div class="image-text-column-below">
+    <div>
+      <h2>Airbus E-Fan</h2>
+      <p>Des piles à combustible remplacent les batteries pour alimenter les turbines électriques de l'avion électrique d'Airbus : E-Fan.</p>
+    </div>
+  </div>
+</div>
