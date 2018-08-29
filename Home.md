@@ -22,6 +22,8 @@ Populate the `<img>` tag like this :
       </a>
     </div>
 
+> If you install and enable the hover3d plug-in, you can easily insert a hover3d image when you click the "hover3d image" button in the editor.
+
 You can mix other image effects with the hover 3D.
 As example : 
 
@@ -72,6 +74,8 @@ It's easy and there's 148 colors available. Simply, insert these lines into your
 
 The result is responsive :
 http://www.template-joomspirit.com/template-joomla/template-123/index.php?option=com_content&view=article&id=41&Itemid=179
+
+> If you install and enable the imagetext plug-in, you can easily insert an image with text when you click the "image with text" button in the editor.
 
 ### Image with text vertically
 
