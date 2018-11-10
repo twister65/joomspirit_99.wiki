@@ -82,12 +82,13 @@ http://www.template-joomspirit.com/template-joomla/template-123/index.php?option
 You can create a block with an image on the top and the text of your choice below.
 Simply, insert these lines into your HTML editor : 
 
-    <div class="image-text-below color-slateblue">
-      <span class="image-text-image-below" style="background-image:url('images/transports/E-Fan.jpg');" >E-Fan</span>
-      <div class="image-text-column-below">
+    <div class="image-text-below color-lightslategrey">
+      <img class="image-text-image" src="images/YOUR-IMAGE.jpg"  alt="" />
+      <div class="image-text-column">
         <div>
-          <h2>Airbus E-Fan</h2>
-          <p>Des piles à combustible remplacent les batteries pour alimenter les turbines électriques de l'avion électrique d'Airbus : E-Fan.</p>
+          <h2>Your Title</h2>
+          <p>Your text here</p>
+          <p><a  href="URL OF THE LINK" >View more</a></p>
         </div>
       </div>
     </div>
